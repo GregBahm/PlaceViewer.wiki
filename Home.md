@@ -1,6 +1,6 @@
 Welcome to the PlaceViewer wiki!
 # Requirements
-The PlaceViewer is currently built for Windows. It's a Unity project, so it could work on another platform with a pretty trivial bit of change. I'm currently relying on System.Windows.Forms for the FolderDialog browser in the ImageProcessor. It's easy enough to just hardcode OutputFolder in BakingScript.cs and MainViewerScript.cs if you want to work around that problem.
+The PlaceViewer is currently built for Windows. It's a Unity project, so it could work on another platform with a pretty trivial bit of change. I'm relying on System.Windows.Forms for the FolderDialog browser in the ImageProcessor. It's easy enough to just hardcode OutputFolder in BakingScript.cs and MainViewerScript.cs if you want to work around that problem.
 
 The controls are built for the Occulus Touch, but theoretically any 6 DOF VR controls would work. I don't have a way to test that though, because I only own an Occulus.
 
