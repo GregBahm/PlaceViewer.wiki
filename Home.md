@@ -10,4 +10,4 @@ The PlaceViewer was built in Unity 4.6. The project consists of a scene called "
 # How to use the PlaceViewer:
 The source data is 54 mb of pixel diffs that need to be baked into 87 gigs of PNG data. The scene "BakingScene" bakes the data out. Run that scene, select a folder where you want to write the data, and then wait for the progress bar to get to 100%.
 
-Once the data is written out, run "MainScene" in VR. If you gaze directly at your controllers, you'll see tooltips of what the buttons do. Have fun!
+Once the data is written out, run "MainScene" in VR. If you gaze directly at your controllers, you'll see tooltips for what the buttons do. Have fun!
