@@ -9,7 +9,7 @@ The source data is 54 mb of pixel diffs that need to be baked into about a hundr
 Once the data is written out, run "MainScene" in VR. If you gaze directly at your controllers, you'll see tooltips for what the buttons do. Have fun!
 
 # How to Build the PlaceViewer from source
-The PlaceViewer was built in Unity 5.5. The project consists of a scene called "MainScene," where the magic happens, and "BakingScene" which bakes the source data into data appropriate for the main viewer scene. You can [download Unity](https://unity3d.com/get-unity/download) for free. The project is buildable without needing any UnityPro features. 
+The PlaceViewer was built in Unity 5.5. The project consists of a scene called "MainScene," where the magic happens, and "BakingScene" which bakes the source data into data appropriate for the main viewer scene. You can [download Unity](https://unity3d.com/get-unity/download) for free. The main Viewer scene is buildable without needing any UnityPro features, but the Baking scene using render textures that do require UnityPro.
 
 # Running on platforms other than Windows
 
